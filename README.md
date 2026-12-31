@@ -1,58 +1,34 @@
 # GenWebly
 
-GenWebly is a simple AI-powered web app that helps generate website ideas and UI layouts from user prompts.  
-It’s built to explore how AI can assist early-stage web design and prototyping.
+Describe a website in plain words and get a page you can preview, revise and download. Built with Python, Streamlit and the Gemini API.
 
-## Live Demo
-Try it out!: https://genwebly-v1.streamlit.app
+**Live demo:** https://genwebly-v1.streamlit.app (it sleeps when unused, so press the wake-up button and wait a moment)
 
-## What this project does
-- Takes a user prompt describing a website idea  
-- Uses AI to generate UI and layout suggestions  
-- Displays results through an interactive web interface  
+## What it does
 
-This project focuses on combining **AI + web development** in a practical, beginner-friendly way.
+- Turns a text prompt into a full web page with Gemini
+- Picks a colour theme that suits the topic, such as a cafe, a wedding or a startup
+- Lets you choose the stack and add your own background image
+- Previews the page and shows its source code
+- Takes notes and regenerates the page with your changes
+- Cleans the generated HTML before showing it
 
-## Tech Stack
-- Python  
-- Streamlit  
-- Google Gemini API  
+## Run it
 
-## Project Structure
-```text
-GenWebly/
-├── app.py              # Main Streamlit application
-├── requirements.txt    # Project dependencies
-├── .gitignore          # Ignored files
-├── .devcontainer/      # Development container (optional)
-└── README.md
-```
+You need Python 3 and a Gemini API key.
 
-
-## How to run locally
-1. Clone the repository
-   
-```text
+```bash
 git clone https://github.com/Adhi1106/GenWebly.git
-```
-
-2. Install dependencies
-   
-```text
+cd GenWebly
 pip install -r requirements.txt
-```
-
-3. Run the app
-```text
+echo "GEMINI_API_KEY=your_key_here" > .env
 streamlit run app.py
 ```
 
+`.env` is ignored by Git, so your key stays on your computer.
+
 ## What I learned
-- Building and deploying Streamlit applications
-- Integrating AI APIs into real projects
-- Structuring a project for deployment and reuse
 
-## Author
-Adhira Praveen
-
-B.Tech AIML Student
+- Building and deploying a Streamlit app
+- Calling an AI API and handling its errors
+- Checking and cleaning model output before showing it to a user
